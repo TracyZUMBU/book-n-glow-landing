@@ -39,8 +39,6 @@ Toutes les briques liées aux features retirées (paiement Stripe, fidélité, a
 - `src/pages/PaymentDeposit.tsx`
 - `src/pages/PaymentSuccess.tsx`
 - `src/pages/ProviderOnboarding.tsx`
-- Toutes les pages admin (`src/pages/admin/*` + `src/pages/AdminProviders.tsx`)
-- `src/components/dashboard/AdminSidebar.tsx`
 
 ### Sections de contenu commentées en JSX (à réactiver / supprimer selon décision)
 
@@ -63,6 +61,6 @@ Aucune modification dans cette itération. Tables conservées pour réactivation
 
 1. Remplacer le placeholder du CTA « Télécharger l'app » par le vrai lien (App Store / Play Store).
 2. Supprimer définitivement les fichiers listés ci-dessus.
-3. Supprimer les routes presta/admin du `App.tsx`.
+3. Supprimer les routes presta du `App.tsx` (la section admin a été supprimée en décembre 2026, remplacée par le back-office).
 4. Réviser CGU et FAQ : décider entre suppression définitive des sections commentées ou réactivation partielle.
 5. Statuer sur les tables Supabase obsolètes (migration de suppression vs conservation).

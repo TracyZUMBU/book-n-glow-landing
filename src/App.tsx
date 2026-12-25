@@ -6,11 +6,6 @@ import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import GoogleAnalytics from "./components/GoogleAnalytics";
 import SiteHeader from "./components/home/SiteHeader";
 import ScrollToTop from "./components/ScrollToTop";
-import AdminBookingDetail from "./pages/admin/AdminBookingDetail";
-import AdminBookings from "./pages/admin/AdminBookings";
-import AdminLayout from "./pages/admin/AdminLayout";
-import AdminProviderDetail from "./pages/admin/AdminProviderDetail";
-import AdminProviders from "./pages/AdminProviders";
 import Auth from "./pages/Auth";
 import Booking from "./pages/Booking";
 import CGU from "./pages/CGU";
@@ -106,19 +101,6 @@ const App = () => (
             <Route path="disponibilites" element={<ProviderAvailability />} />
             <Route path="parametres" element={<ProviderSettings />} />
           </Route> */}
-          {/* Admin Dashboard with nested routes */}
-          <Route path="/admin" element={<AdminLayout />}>
-            <Route path="bookings" element={<AdminBookings />} />
-            <Route
-              path="bookings/:bookingId"
-              element={<AdminBookingDetail />}
-            />
-            <Route path="prestataires" element={<AdminProviders />} />
-            <Route
-              path="prestataires/:providerId"
-              element={<AdminProviderDetail />}
-            />
-          </Route>
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
